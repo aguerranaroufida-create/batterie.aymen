@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aymen Batterie | عالم البطاريات - طاقة تدفعك للأمام</title>
+  <meta name="description" content="Aymen Batterie - عالم البطاريات. توصيل وتركيب بطاريات السيارات في المنزل والمحل بالرغاية والجزائر العاصمة 24/24. بطاريات أصلية 100%، AGM وهجينة، وشواحن ذكية." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-black: #09090b;
+      --bg-dark: #111115;
+      --bg-card: #17171d;
+      --bg-card-hover: #1e1e26;
+      --gold: #f5b700;
+      --gold-bright: #ffd000;
+      --gold-dark: #c99200;
+      --gold-soft: rgba(245, 183, 0, 0.14);
+      --border-gold: rgba(245, 183, 0, 0.28);
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --text-main: #ffffff;
+      --text-muted: #b4b4c0;
+      --whatsapp: #22c55e;
+      --whatsapp-dark: #16a34a;
+      --radius: 18px;
+      --shadow-gold: 0 12px 35px rgba(245, 183, 0, 0.18);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: var(--bg-black);
+      color: var(--text-main);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    /* Top Header & Custom Logo */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(9, 9, 11, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-gold);
+    }
+
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 0;
+      gap: 12px;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-badge {
+      width: 50px;
+      height: 50px;
+      border-radius: 14px;
+      background: linear-gradient(145deg, #1e1c14, #0d0d10);
+      border: 1.5px solid var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 20px rgba(245, 183, 0, 0.25);
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-title {
+      font-size: 1.15rem;
+      font-weight: 900;
+      letter-spacing: 0.5px;
+      color: var(--text-main);
+      text-transform: uppercase;
+    }
+
+    .brand-title span {
+      color: var(--gold);
+    }
+
+    .brand-sub {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--gold);
+    }
+
+    .header-phone {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-bright));
+      color: #09090b;
+      font-weight: 800;
+      font-size: 0.95rem;
+      padding: 9px 15px;
+      border-radius: 50px;
+      box-shadow: 0 4px 16px rgba(245, 183, 0, 0.3);
+      transition: transform 0.2s ease;
+      direction: ltr;
+    }
+
+    .header-phone:hover {
+      transform: translateY(-2px);
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      padding: 34px 0 48px;
+      background:
+        radial-gradient(circle at 85% 15%, rgba(245, 183, 0, 0.18), transparent 42%),
+        radial-gradient(circle at 15% 80%, rgba(245, 183, 0, 0.1), transparent 40%),
+        linear-gradient(180deg, #0d0d11 0%, #09090b 100%);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--gold-soft);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-bright);
+      padding: 6px 14px;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .pulse-dot {
+      width: 9px;
+      height: 9px;
+      background: #22c55e;
+      border-radius: 50%;
+      box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7);
+      animation: pulse 1.8s infinite;
+    }
+
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7); }
+      70% { box-shadow: 0 0 0 8px rgba(34, 197, 94, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+    }
+
+    .hero-headline {
+      font-size: 2.2rem;
+      font-weight: 900;
+      line-height: 1.25;
+      margin-bottom: 12px;
+    }
+
+    .hero-headline .highlight {
+      color: var(--gold-bright);
+      display: inline-block;
+    }
+
+    .tagline-ribbon {
+      display: inline-block;
+      background: linear-gradient(90deg, var(--gold), var(--gold-bright));
+      color: #09090b;
+      font-weight: 800;
+      font-size: 0.95rem;
+      padding: 6px 16px;
+      border-radius: 8px;
+      margin-bottom: 16px;
+    }
+
+    /* Brother's Poster Showcase Frame */
+    .poster-showcase {
+      margin-bottom: 18px;
+      border-radius: 20px;
+      padding: 6px;
+      background: linear-gradient(145deg, rgba(245, 183, 0, 0.45), rgba(245, 183, 0, 0.08));
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.65), 0 0 24px rgba(245, 183, 0, 0.14);
+    }
+
+    .poster-showcase img {
+      width: 100%;
+      max-height: 440px;
+      object-fit: cover;
+      object-position: center;
+      border-radius: 15px;
+      display: block;
+    }
+
+    .hero-desc {
+      color: var(--text-muted);
+      font-size: 1rem;
+      margin-bottom: 20px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .btn-gold {
+      flex: 1;
+      min-width: 160px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-bright));
+      color: #09090b;
+      font-weight: 800;
+      font-size: 1rem;
+      padding: 13px 20px;
+      border-radius: 14px;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 183, 0, 0.25);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(245, 183, 0, 0.35);
+    }
+
+    .btn-wa {
+      flex: 1;
+      min-width: 160px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--whatsapp);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 1rem;
+      padding: 13px 20px;
+      border-radius: 14px;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-wa:hover {
+      background: var(--whatsapp-dark);
+      transform: translateY(-2px);
+    }
+
+    .trust-badges {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-subtle);
+      padding: 10px 12px;
+      border-radius: 12px;
+      font-size: 0.86rem;
+      font-weight: 700;
+    }
+
+    .trust-icon {
+      color: var(--gold);
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    /* Quick Quote Form Card */
+    .quote-card {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-gold);
+      border-radius: 22px;
+      padding: 24px;
+      box-shadow: var(--shadow-gold);
+      position: sticky;
+      top: 86px;
+      overflow: hidden;
+    }
+
+    .quote-badge {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background: var(--gold-soft);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-bright);
+      font-size: 0.75rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 50px;
+    }
+
+    .quote-card h2 {
+      font-size: 1.35rem;
+      font-weight: 900;
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+
+    .quote-card h2 span {
+      color: var(--gold);
+    }
+
+    .quote-card p {
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      margin-bottom: 18px;
+    }
+
+    .form-group {
+      margin-bottom: 13px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 700;
+      margin-bottom: 5px;
+      color: #e4e4ec;
+    }
+
+    .form-control {
+      width: 100%;
+      background: #0d0d11;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      font-family: 'Cairo', sans-serif;
+      font-size: 0.94rem;
+      padding: 11px 14px;
+      border-radius: 12px;
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+
+    .form-control:focus {
+      border-color: var(--gold);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    /* Sections General */
+    section {
+      padding: 46px 0;
+    }
+
+    .section-head {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .section-kicker {
+      color: var(--gold);
+      font-size: 0.88rem;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    .section-title {
+      font-size: 1.75rem;
+      font-weight: 900;
+      margin-bottom: 8px;
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      max-width: 580px;
+      margin: 0 auto;
+    }
+
+    /* Special Categories Strip */
+    .categories-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .cat-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius);
+      padding: 18px 14px;
+      text-align: center;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .cat-card:hover {
+      transform: translateY(-4px);
+      background: var(--bg-card-hover);
+    }
+
+    .cat-icon {
+      width: 48px;
+      height: 48px;
+      margin: 0 auto 10px;
+      border-radius: 14px;
+      background: var(--gold-soft);
+      color: var(--gold-bright);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.45rem;
+    }
+
+    .cat-card h3 {
+      font-size: 0.98rem;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+
+    .cat-card p {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* Batteries Catalog */
+    .batteries-section {
+      background: var(--bg-dark);
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .batteries-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+    }
+
+    .bat-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .bat-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-4px);
+    }
+
+    .bat-top {
+      background: linear-gradient(145deg, #1b1912, #101014);
+      padding: 24px 16px;
+      text-align: center;
+      border-bottom: 1px solid var(--border-gold);
+      position: relative;
+    }
+
+    .bat-tag {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: var(--gold-soft);
+      color: var(--gold-bright);
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+
+    .bat-ah {
+      font-size: 2rem;
+      font-weight: 900;
+      color: var(--gold-bright);
+      direction: ltr;
+      letter-spacing: 0.5px;
+    }
+
+    .bat-body {
+      padding: 18px 16px;
+      text-align: center;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .bat-title {
+      font-size: 1.05rem;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+
+    .bat-desc {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    .bat-price {
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+
+    .btn-order-bat {
+      width: 100%;
+      background: transparent;
+      border: 1.5px solid var(--gold);
+      color: var(--gold-bright);
+      font-family: 'Cairo', sans-serif;
+      font-weight: 800;
+      font-size: 0.92rem;
+      padding: 10px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn-order-bat:hover {
+      background: var(--gold);
+      color: #09090b;
+    }
+
+    /* Services & Why Us */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .service-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-right: 4px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .srv-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--gold-soft);
+      color: var(--gold-bright);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      flex-shrink: 0;
+    }
+
+    .service-card h3 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+
+    .service-card p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    /* Coverage & Location */
+    .coverage-box {
+      background: linear-gradient(145deg, #16161c, #101014);
+      border: 1px solid var(--border-gold);
+      border-radius: 22px;
+      padding: 28px 22px;
+      text-align: center;
+    }
+
+    .communes-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 9px;
+      margin: 20px 0 24px;
+    }
+
+    .commune-pill {
+      background: #0d0d11;
+      border: 1px solid rgba(245, 183, 0, 0.35);
+      color: #f4f4f8;
+      padding: 7px 15px;
+      border-radius: 50px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .commune-pill:hover,
+    .commune-pill.active {
+      background: var(--gold);
+      color: #09090b;
+      border-color: var(--gold);
+    }
+
+    .map-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-bright);
+      padding: 11px 20px;
+      border-radius: 12px;
+      font-weight: 800;
+      font-size: 0.92rem;
+      transition: background 0.2s ease;
+    }
+
+    .map-btn:hover {
+      background: var(--gold-soft);
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      max-width: 760px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      color: var(--text-main);
+      font-family: 'Cairo', sans-serif;
+      font-size: 0.98rem;
+      font-weight: 800;
+      padding: 16px 18px;
+      text-align: right;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+    }
+
+    .faq-arrow {
+      color: var(--gold);
+      transition: transform 0.25s ease;
+      font-size: 0.9rem;
+    }
+
+    .faq-item.open .faq-arrow {
+      transform: rotate(180deg);
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+      padding: 0 18px;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    .faq-item.open .faq-answer {
+      max-height: 180px;
+      padding-bottom: 16px;
+    }
+
+    /* Footer */
+    footer {
+      background: #060608;
+      border-top: 1px solid var(--border-gold);
+      padding: 32px 0 90px;
+      text-align: center;
+    }
+
+    .footer-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .footer-info {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-bottom: 12px;
+    }
+
+    .footer-phone {
+      display: inline-block;
+      color: var(--gold-bright);
+      font-size: 1.25rem;
+      font-weight: 900;
+      direction: ltr;
+      margin-bottom: 14px;
+    }
+
+    .copyright {
+      font-size: 0.8rem;
+      color: #71717a;
+    }
+
+    /* Floating WhatsApp Button */
+    .floating-wa {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      z-index: 999;
+      background: var(--whatsapp);
+      color: #ffffff;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 25px rgba(34, 197, 94, 0.45);
+      transition: transform 0.2s ease;
+    }
+
+    .floating-wa:hover {
+      transform: scale(1.08);
+    }
+
+    /* Responsive */
+    @media (max-width: 860px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+      .quote-card {
+        position: static;
+      }
+      .categories-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-headline {
+        font-size: 1.82rem;
+      }
+      .trust-badges {
+        grid-template-columns: 1fr;
+      }
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header with Custom SVG Logo -->
+  <header>
+    <div class="container nav-bar">
+      <a href="#" class="brand-logo">
+        <div class="logo-badge" aria-hidden="true">
+          <svg width="30" height="30" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="4" y="10" width="28" height="19" rx="4" stroke="#F5B700" stroke-width="2.4" fill="#17171D"/>
+            <rect x="9" y="6" width="5" height="4" rx="1.2" fill="#FFD000"/>
+            <rect x="22" y="6" width="5" height="4" rx="1.2" fill="#FFD000"/>
+            <path d="M19.5
